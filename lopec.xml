@@ -1,10 +1,10 @@
 <LUPPO>
     <Source>
         <Name>auratask</Name>
-        <Homepage>https://github.com/Antolun/auratask</Homepage>
+        <Homepage>https://github.com/TUSECO/auratask</Homepage>
         <Packager>
-            <Name>Solzic0</Name>
-            <Email>solzic0@yandex.com</Email>
+            <Name>Kurtürk</Name>
+            <Email>kurturkish@yandex.com</Email>
         </Packager>
         <License>GPLv3</License>
         <IsA>app:gui</IsA>
@@ -32,15 +32,15 @@
             <Date>2026-08-15</Date>
             <Version>2.0.1</Version>
             <Comment>PiSi builder removed. Luppo builder added!</Comment>
-            <Name>Solzic0</Name>
-            <Email>solzic0@yandex.com</Email>
+            <Name>Kurtürk</Name>
+            <Email>kurturkish@yandex.com</Email>
         </Update>
         <Update release="1">
             <Date>2026-08-10</Date>
             <Version>2.0.0</Version>
             <Comment>AuraTask package release</Comment>
-            <Name>Solzic0</Name>
-            <Email>solzic0@yandex.com</Email>
+            <Name>Kurtürk</Name>
+            <Email>kurturkish@yandex.com</Email>
         </Update>
     </History>
 </LUPPO>

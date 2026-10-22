@@ -18,7 +18,7 @@ AuraTask is a desktop productivity application built with Python and PyQt6 (Qt6)
 
 ```bash
 # 1. Clone the Repository
-git clone https://github.com/Antolun/auratask.git
+git clone https://github.com/TUSECO/auratask.git
 cd auratask
 
 # 2. Build
